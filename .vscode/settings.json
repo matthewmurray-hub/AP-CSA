@@ -1,0 +1,7 @@
+{
+    "java.project.sourcePaths": [
+        "Tester/src",
+        "Tester/.vscode",
+        ""
+    ]
+}
